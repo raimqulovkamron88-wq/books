@@ -1,0 +1,31 @@
+{
+  "name": "young-adults-books",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,magenta \"node --env-file-if-exists=.env --watch server/start.js\" \"vite --host\"",
+    "build": "vite build",
+    "start": "vite build && node --env-file-if-exists=.env server/start.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.14",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^8.2.2",
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
